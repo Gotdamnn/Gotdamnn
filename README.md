@@ -1,16 +1,26 @@
-## Hi there 👋
+# 🚀 My GitHub Contribution Activity (2026)
 
-<!--
-**Gotdamnn/Gotdamnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![GitHub Contributions](./github-contributions-2026.png)
 
-Here are some ideas to get you started:
+## 📊 Overview
+This image shows my GitHub contribution activity over the past year.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🟩 Total Contributions: **65**
+- 📅 Active Months: August, November, January, February
+- 💻 Focus: Continuous learning and project development
+
+## 🎯 Goals
+- Increase consistency in daily commits
+- Contribute more to personal and collaborative projects
+- Improve coding skills through real-world applications
+
+## 🛠 Technologies I’m Working With
+- HTML, CSS, JavaScript
+- Java
+- Flutter & Dart
+- Cloud & IoT Development
+
+---
+
+⭐ *Consistency is better than intensity. More commits coming soon!*
+
