@@ -1,26 +1,79 @@
-# 🚀 My GitHub Contribution Activity (2026)
+Hi there, I’m Carl 👋
 
-![GitHub Contributions](./github-contributions-2026.png)
+Full-Stack Developer | Continuous Learner | Tech Enthusiast
 
-## 📊 Overview
+📊 Overview
 This image shows my GitHub contribution activity over the past year.
 
-- 🟩 Total Contributions: **65**
-- 📅 Active Months: August, November, January, February
-- 💻 Focus: Continuous learning and project development
+🟩 Total Contributions: 65
+📅 Active Months: August, November, January, February
+💻 Focus: Continuous learning and project development
 
-## 🎯 Goals
-- Increase consistency in daily commits
-- Contribute more to personal and collaborative projects
-- Improve coding skills through real-world applications
+🎯 Goals
 
-## 🛠 Technologies I’m Working With
-- HTML, CSS, JavaScript
-- Java
-- Flutter & Dart
-- Cloud & IoT Development
+Increase consistency in daily commits
 
----
+Contribute more to personal and collaborative projects
 
-⭐ *Consistency is better than intensity. More commits coming soon!*
+Improve coding skills through real-world applications
 
+💻 Tech Stack
+
+Full-Stack Developer
+Focused on building scalable applications with modern technologies.
+
+🌐 Frontend
+
+
+
+
+
+
+⚙️ Backend
+
+
+
+
+
+
+☁️ Cloud & IoT
+
+
+
+
+🔧 Core Competencies
+
+Frontend Development
+
+Backend Architecture
+
+RESTful API Design
+
+Database Management
+
+Mobile Application Development
+
+Cloud Fundamentals
+
+🚀 Current Focus
+
+Authentication & Authorization
+
+Middleware Architecture
+
+Application Deployment
+
+Microsoft Azure Services
+
+Backend Security Practices
+
+📈 GitHub Stats
+
+
+
+
+
+
+⭐ Consistency is better than intensity. More commits coming soon!
+
+GitHub: https://github.com/Gotdamnn
